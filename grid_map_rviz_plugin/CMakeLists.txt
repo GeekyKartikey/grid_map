@@ -133,10 +133,11 @@ endif()
 ament_export_include_directories(include)
 ament_export_targets(${PROJECT_NAME} HAS_LIBRARY_TARGET)
 ament_export_dependencies(
-  Qt5
+  Qt5Widgets
+  grid_map_msgs
+  grid_map_ros
   rviz_common
   geometry_msgs
-  map_msgs
   nav_msgs
   rclcpp
 )
